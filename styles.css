@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "SN Pro", sans-serif;
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tab-container{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    height: 50vh;
+    border-radius: 10px;
+    border: 2px solid black;
+    padding: 15px;
+    gap: 5px;
+}
+
+.tab-list{
+    height: 15%;
+    display: flex;
+    align-items: center;
+}
+.tab-list ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: left;
+    gap: 20px;
+}
+.tab-list li{
+    position: relative;
+    cursor: pointer;
+    padding: 5px 0;
+}
+.tab-list .active::after{
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    width: calc(100% + 10px);
+    height: 2px;
+    left: -5px;
+    background-color: black;
+}
+
+.tab-upper-message{
+    display: flex;
+    align-items: center;
+    height: 25%;
+}
+.tab-bottom-message{
+    display: flex;
+    align-items: center;
+    height: 15%;
+}
+
+.tab-content{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border-radius: 10px;
+    height: 40%;
+}
+.tab-content .hidden{
+    display: none;
+}

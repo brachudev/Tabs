@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Tabs</title>
+</head>
+<body>
+    <div class="tab-container">
+        <div class="tab-list">
+            <ul>
+                <li data-tab="tab-1" class="active">First Tab</li>
+                <li data-tab="tab-2">Second Tab</li>
+                <li data-tab="tab-3">Third Tab</li>
+                <li data-tab="tab-4">Fourth Tab</li>
+            </ul>
+        </div>
+        <div class="tab-upper-message">
+            <p>
+                Clicking each tab should hide the content of the other tab and show the content
+                of clicked tab. By default, enable the first tab.
+            </p>
+        </div>
+        <div class="tab-content">
+            <p id="tab-1" class="content-item">First tab content to be displayed here.</p>
+            <p id="tab-2" class="content-item hidden">Second tab content to be displayed here.</p>
+            <p id="tab-3" class="content-item hidden">Third tab content to be displayed here.</p>
+            <p id="tab-4" class="content-item hidden">Fourth tab content to be displayed here.</p>
+        </div>
+        <div class="tab-bottom-message">
+            <p>Add some dummy content or just add a simple text showing the tab.</p>
+        </div>
+    </div>
+</body>
+
+<script src="script.js"></script>
+</html>
